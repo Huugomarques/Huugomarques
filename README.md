@@ -2,7 +2,7 @@
 
 **Software Developer · IT Support / Help Desk · IoT & Arduino projects**
 
-I'm a Brazilian IT professional based in San Tammaro (CE), Italy. I work across software development and IT support, and I build personal mechatronics projects with Arduino.
+I'm a Brazilian IT professional based in Napoli, Italy. I work across software development and IT support, and I build personal mechatronics projects with Arduino.
 
 ## What I do
 
