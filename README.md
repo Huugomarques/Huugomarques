@@ -1,26 +1,31 @@
-# Hi, I'm Hugo Marques 👋
+# Hey, I'm Hugo Marques 👋
 
-**Software Developer · IT Support / Help Desk · IoT & Arduino projects**
+### I build software, fix systems, and tinker with hardware.
 
-I'm a Brazilian IT professional based in Napoli, Italy. I work across software development and IT support, and I build personal mechatronics projects with Arduino.
+I'm a Brazilian IT professional based in **Napoli, Italy**. My work sits where code meets the real world: software development, IT support, IoT, and personal mechatronics projects with Arduino.
 
-## What I do
+- 🔭 **Currently exploring:** mechatronics and embedded systems with Arduino — sensors, automation, and making physical things respond to code
+- 🤖 **Building:** [Balu](https://github.com/Huugomarques/balu), a 3D robot that lives on your Mac screen, built with Swift
+- 🧑‍💻 **Background:** software development, including IoT systems in Brazil, plus IT Support / Help Desk experience in Brazil and Italy — ITIL 4 Foundation certified
+- 🛠️ **I like problems you can touch:** a broken workstation, a sensor that won't read, a system that needs automating
 
-- **Software development** — including development for IoT systems at Foz Sustentável (Brazil)
-- **IT Support / Help Desk** — user support and technical assistance in Brazil and Italy, ITIL 4 Foundation certified
-- **Mechatronics (personal projects)** — Arduino-based builds exploring sensors, automation and embedded systems
+## Toolbox
 
-## Tech & tools
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-- **Systems:** macOS · Windows Server · Linux
-- **Automation & scripting:** PowerShell
-- **Hardware / IoT:** Arduino
-- **Support:** Help Desk / Service Desk · ticketing · user assistance
+## What you'll find here
+
+Experiments at the intersection of **software, systems and hardware** — from a desktop robot in Swift to Arduino builds and support automation. Some projects start as a fix for an everyday problem; the good ones turn into something worth sharing.
 
 ## Languages
 
 Portuguese (native) · Italian (C1) · Spanish (B2) · English (basic)
 
-## Find me
+## Connect
 
-- LinkedIn: https://www.linkedin.com/in/hugo-marques-dev
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hugo-marques-dev)
